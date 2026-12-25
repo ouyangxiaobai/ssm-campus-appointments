@@ -1,0 +1,4 @@
+conf/db.properties
+target/
+*.class
+*.jar
